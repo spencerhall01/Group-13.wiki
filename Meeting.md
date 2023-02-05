@@ -1,4 +1,4 @@
-Welcome to the Group-13 wiki!
+Welcome to the Group-13 wiki
 
 2/2/2023 ~ 40 mins
 
