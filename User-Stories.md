@@ -20,9 +20,11 @@ User Story 4 - Returning  user login with credentials
 
 Acceptance Criteria:
 
-As a returning user, I should select "returning user" to be prompted to enter my login credentials before proceeding to search and purchase items
+As a returning user, I should select "returning user" to be prompted to enter my login credentials before proceeding to search and purchase items.
 
 User Story 5 - Returning user purchasing items
+
+Acceptance Criteria:
 
 As a returning user, I want to be able to enter in my login credentials before potentially purchasing an item.
 
