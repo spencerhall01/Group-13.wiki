@@ -10,7 +10,7 @@
 - Met to collaborate on SRS document
 - Decided on features, frameworks, and languages
 
-2/21/2023 ~ 45 mins
+2/21/2023 ~ 1hr mins
 
 - Discussing user diagrams and diagram formats
 - Assigning use case diagrams amongst us to complete. 
