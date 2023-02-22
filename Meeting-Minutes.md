@@ -9,3 +9,13 @@
 
 - Met to collaborate on SRS document
 - Decided on features, frameworks, and languages
+
+2/21/2023 ~ 45 mins
+
+- Discussing user diagrams and diagram formats
+- Assigning use case diagrams amongst us to complete. 
+Spencer: Buyer
+George: Seller
+Kyana: Admin
+- Spencer: Getting started on the class diagram outline for George and I. Spencer reaching out to TA regarding sequence diagrams, user stories, and how they correlate.
+- Kyana: looking at Django and understanding frameworks
