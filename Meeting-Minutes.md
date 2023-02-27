@@ -17,5 +17,5 @@
 Spencer: Buyer
 George: Seller
 Kyana: Admin
-- Spencer: Getting started on the class diagram outline for George and I. Spencer reaching out to TA regarding sequence diagrams, user stories, and how they correlate.
+- Spencer: Getting started on the class diagram outline for George and Kyana. Spencer reaching out to TA regarding sequence diagrams, user stories, and how they correlate.
 - Kyana: looking at Django and understanding frameworks
