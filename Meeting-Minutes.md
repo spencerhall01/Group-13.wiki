@@ -22,7 +22,7 @@ Kyana: Admin
 
 2/28/2023 ~ 1hr
 
--Sharing user and class diagrams
--Discussing sequence diagram formats
--Q for TA: How many sequence diagrams?
--Everyone working on sequence diagrams to show TA
+- Sharing user and class diagrams
+- Discussing sequence diagram formats
+- Q for TA: How many sequence diagrams?
+- Everyone working on sequence diagrams to show TA
