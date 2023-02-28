@@ -19,3 +19,10 @@ George: Seller
 Kyana: Admin
 - Spencer: Getting started on the class diagram outline for George and Kyana. Spencer reaching out to TA regarding sequence diagrams, user stories, and how they correlate.
 - Kyana: looking at Django and understanding frameworks
+
+2/28/2023 ~ 1hr
+
+-Sharing user and class diagrams
+-Discussing sequence diagram formats
+-Q for TA: How many sequence diagrams?
+-Everyone working on sequence diagrams to show TA
