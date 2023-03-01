@@ -5,24 +5,24 @@
 - Discussed SQL and Django web framework for Sprint 1
 - Set up weekly meeting time
 
-2/8/2023 ~ 1 hr. 30 mins
+2/8/2023 ~ 1hr. 30 mins
 
 - Met to collaborate on SRS document
 - Decided on features, frameworks, and languages
 
-2/21/2023 ~ 1hr
+2/21/2023 ~ 1hr.
 
 - Discussing user diagrams and diagram formats
 - Assigning use case diagrams amongst us to complete. 
-Spencer: Buyer
-George: Seller
-Kyana: Admin
+- Spencer: Buyer
+- George: Seller
+- Kyana: Admin
 - Spencer: Getting started on the class diagram outline for George and Kyana. Spencer reaching out to TA regarding sequence diagrams, user stories, and how they correlate.
 - Kyana: looking at Django and understanding frameworks
 
-2/28/2023 ~ 1hr
+2/28/2023 ~ 1hr. 15 mins
 
 - Sharing user and class diagrams
 - Discussing sequence diagram formats
 - Q for TA: How many sequence diagrams?
-- Everyone working on sequence diagrams to show TA
+- Everyone working on sequence diagrams for user stories to show TA
