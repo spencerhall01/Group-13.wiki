@@ -16,7 +16,7 @@ As a returning user, I want to be able to enter in my login credentials before p
 
 **User Story 5 - Logging out of e-commerce store**
 
-As a returning user, whether or not I make a purchase, I want to be able to log in and out of the e-commerce store.
+All users should be able to log in and out of the e-commerce store.
 
 **User Story 6 - Admin privileges**
 
