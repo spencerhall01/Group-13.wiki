@@ -40,7 +40,7 @@ As an admin, I can oversee, approve, and block new user accounts and products en
 
 **User Story 8 - Admin login with credentials**
 
-As an Admin , I should be prompted to enter my login credentials before proceeding to search and purchase items.
+As an Admin , I should be prompted to enter my login credentials before proceeding.
 
 
 **User Story 9 - Admin logout**
