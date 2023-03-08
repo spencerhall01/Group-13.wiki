@@ -26,3 +26,10 @@
 - Discussing sequence diagram formats
 - Q for TA: How many sequence diagrams?
 - Everyone working on sequence diagrams for user stories to show TA
+
+3/7/2023 ~ 1hr
+
+- Making finishing touches for Sprint 2
+- Kyana: Getting started on Architecture Diagram
+- Will be splitting Component Level Designs amongst the 3 of us
+- Preparing for meeting with professor Thursday
