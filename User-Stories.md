@@ -25,7 +25,7 @@ As a seller, I can add, sell, and receive payments for my available products.
 
 **User Story 6 - Seller login with credentials**
 
-As a Buyer, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items.
+As a Seller, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items.
 
 
 **User Story 7 - Seller logout**
