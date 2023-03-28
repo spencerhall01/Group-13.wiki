@@ -33,3 +33,9 @@
 - Kyana: Getting started on Architecture Diagram
 - Will be splitting Component Level Designs amongst the 3 of us
 - Preparing for meeting with professor Thursday
+
+3/28/2023 ~ 30 mins.
+
+-Discussing Sprint 3 and what we'll be doing for the week
+-Goal: implement login/log out as our requirement for all three user types
+-George: Django, Kyana: phpmyadmin, Spencer: circle ci 
