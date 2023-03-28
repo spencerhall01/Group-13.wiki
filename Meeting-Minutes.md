@@ -36,8 +36,8 @@
 
 3/28/2023 ~ 30 mins.
 
--Discussing Sprint 3 and what we'll be doing for the week
--Goal: implement login/log out as our requirement for all three user types
--George: Django
--Kyana: phpmyadmin
--Spencer: circle ci
+- Discussing Sprint 3 and what we'll be doing for the week
+- Goal: implement login/log out as our requirement for all three user types
+- George: Django
+- Kyana: phpmyadmin
+- Spencer: circle ci
