@@ -38,4 +38,6 @@
 
 -Discussing Sprint 3 and what we'll be doing for the week
 -Goal: implement login/log out as our requirement for all three user types
--George: Django, Kyana: phpmyadmin, Spencer: circle ci 
+-George: Django
+-Kyana: phpmyadmin
+-Spencer: circle ci
