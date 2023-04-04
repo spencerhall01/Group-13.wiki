@@ -42,7 +42,7 @@
 - Kyana: phpmyadmin
 - Spencer: circle ci
 
-4/4/2023 ~ 30 mins.
+4/4/2023 ~ 50 mins.
 
 - George explaining Django and progress on Admin interface
 - Dividing webpage responsibilities
