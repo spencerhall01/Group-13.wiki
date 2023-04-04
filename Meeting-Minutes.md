@@ -42,8 +42,10 @@
 - Kyana: phpmyadmin
 - Spencer: circle ci
 
-4/4/2023
+4/4/2023 ~ 30 mins.
 
 - George explaining Django and progress on Admin interface
 - Dividing webpage responsibilities
-- 
+- George will be sending files for Spencer and I to pick up on Django
+- Spencer will be continuing to work on circleci and test cases
+- Kyana will begin working on seller interface
