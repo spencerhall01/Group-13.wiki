@@ -41,3 +41,9 @@
 - George: Django
 - Kyana: phpmyadmin
 - Spencer: circle ci
+
+4/4/2023
+
+- George explaining Django and progress on Admin interface
+- Dividing webpage responsibilities
+- 
