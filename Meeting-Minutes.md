@@ -49,3 +49,6 @@
 - George will be sending files for Spencer and I to pick up on Django
 - Spencer will be continuing to work on circleci and test cases
 - Kyana will begin working on seller interface
+
+4/11/2023 ~ 1hr 30 mins.
+- Working on getting server running
