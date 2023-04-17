@@ -1,4 +1,4 @@
-User Story:
+User Story: Buyer browsing items
 
  - Buyers will be able to browse the available products.
 
