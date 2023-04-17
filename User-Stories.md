@@ -15,6 +15,8 @@ Acceptance Testing:
 - Test the search functionality by entering different search terms and verifying that the results match the entered keywords or product names. Ensure that the search is case-insensitive, and that it returns relevant results even for partial matches.
 - Test the real-time update feature by adding new products to the database and verifying that they are displayed correctly.
 
+***
+
 **USER STORY 2 - Buyer purchasing items**
 
  - _As a buyer, I want to search for items from various categories. If I find an item I like, I can then purchase it._
@@ -38,6 +40,8 @@ Acceptance Testing:
  - Test the checkout functionality by entering a shipping address, selecting a payment method, and placing an order. Verify that the order confirmation page is displayed correctly, and that the order details are accurate.
  - Test the payment gateway integration by simulating different payment scenarios, such as successful payment, failed payment, and payment cancellation. Verify that the payment process is secure and that the payment confirmation page is displayed correctly.
 
+***
+
 **User Story 3 - Buyer login with credentials**
 
  - _As a Buyer, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items._
@@ -59,6 +63,8 @@ Acceptance Testing:
  - Test the registration functionality by entering valid and invalid user data and verifying that the application accepts and rejects them accordingly.
  - Test the session management functionality by verifying that the application maintains the user's session data securely and clears it when the user logs out or the session expires.
  - Test the security features by verifying that the application implements SSL, HTTPS, and other security standards and protocols to protect the user's data.
+
+***
 
 **User Story 4 - Buyer logout**
 
