@@ -51,4 +51,15 @@
 - Kyana will begin working on seller interface
 
 4/11/2023 ~ 1hr 30 mins.
+
 - Working on getting server running
+
+4/13/2023 ~ 1hr 30 mins.
+
+- Continuing to work on website together
+- Bug-fixing some front-end and back-end capabilities
+- Functional testing of login/logout
+- Functional testing of search and product page
+- Functional testing of cart
+- Functional testing of admin and seller activities
+- Assigning tasks: Kyana-frontend, George-testing, Spencer-testing
