@@ -1,6 +1,6 @@
 **USER STORY 1 - Buyer browsing items**
 
-Buyers will be able to browse the available products.
+ - _Buyers will be able to browse the available products._
 
 Task Breakdown:
 
@@ -17,7 +17,7 @@ Acceptance Testing:
 
 **USER STORY 2 - Buyer purchasing items**
 
-As a buyer, I want to search for items from various categories. If I find an item I like, I can then purchase it.
+ - _As a buyer, I want to search for items from various categories. If I find an item I like, I can then purchase it._
 
 Task Breakdown:
 
@@ -40,7 +40,7 @@ Acceptance Testing:
 
 **User Story 3 - Buyer login with credentials**
 
-As a Buyer, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items.
+ - _As a Buyer, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items._
 
 Task Breakdown:
 
