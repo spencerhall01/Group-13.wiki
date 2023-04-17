@@ -1,1 +1,0 @@
-[User Stories](https://github.com/spencerhall01/Group-13/wiki/TEST/User-Stories)
