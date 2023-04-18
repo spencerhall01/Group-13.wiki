@@ -24,7 +24,6 @@ Task Breakdown:
  - Implement a search results page that displays products matching the search criteria in a user-friendly manner.
  - Implement pagination to ensure that search results are displayed in a manageable and easily navigable format.
  - Integrate the search function with the product catalog, so that only products that are available for purchase are displayed in the search results.
- - Implement filters for search results based on various criteria, such as price range, seller rating, product rating, etc.
 
 Acceptance Testing:
 
@@ -55,7 +54,7 @@ Task Breakdown:
  - Develop a shopping cart feature for adding products to a user's cart.
  - Create a checkout page for users to review their cart and enter their shipping and payment information.
  - Integrate with a payment gateway to process transactions securely.
- - Create a user account page for viewing order history and tracking information.
+ - Create a user account page for viewing order history.
  - Implement an inventory management system to track stock levels and availability.
 
 Acceptance Testing:
