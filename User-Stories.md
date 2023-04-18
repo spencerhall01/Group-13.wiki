@@ -1,6 +1,6 @@
-**USER STORY 1 - Buyer browsing items**
+**USER STORY 1 - User logging in/out**
 
- - _Buyers will be able to browse the available products._
+_As a user (buyer, seller, or admin), I want to be able to log in and out of my account to perform different actions based on my role._
 
 Task Breakdown:
 
@@ -17,9 +17,9 @@ Acceptance Testing:
 
 ***
 
-**USER STORY 2 - Buyer purchasing items**
+**USER STORY 2 - Buyer searching for products**
 
- - _As a buyer, I want to search for items from various categories. If I find an item I like, I can then purchase it._
+_As a buyer, I want to be able to search for products based on keywords or categories so that I can easily find the items I'm interested in._
 
 Task Breakdown:
 
@@ -38,9 +38,9 @@ Acceptance Testing:
 
 ***
 
-**User Story 3 - Buyer login with credentials**
+**USER STORY 3 - Buyer comparing products**
 
- - _As a Buyer, I should be prompted to create an account or enter my login credentials before proceeding to search and purchase items._
+_As a buyer, I want to be able to compare products from multiple sellers based on price, reviews, and other factors so that I can make an informed purchasing decision._
 
 Task Breakdown:
 
@@ -62,26 +62,36 @@ Acceptance Testing:
 
 ***
 
-**User Story 4 - Buyer logout**
+**USER STORY 4 - Buyer purchasing products**
 
-As a Buyer, I should be able to logout when finished within the application.
+_As a buyer, I want to be able to add products to my cart and complete the checkout process, including entering my shipping and payment information._
 
+***
 
-**User Story 5 - Seller activities**
+**USER STORY 5 - Buyer returning products**
 
-Seller logs in, adds items, sells items, receives payments and logs out. 
+_As a buyer, I want to be able to initiate returns for products that are damaged or not as described and receive a refund or exchange for my purchase._
 
+***
 
-**User Story 6 - Admin privileges**
+**USER STORY 6 - Seller adding products**
 
-As an admin, I can oversee, approve, and block new user accounts and products enlisted.
+_As a seller, I want to be able to add new products to my inventory, including product descriptions, prices, and images._
 
+***
 
-**User Story 7 - Admin login with credentials**
+**USER STORY 7 - Seller receiving payments**
 
-As an Admin , I should be prompted to create an account or enter my login credentials before proceeding.
+_As a seller, I want to be able to receive payments for my sales through the website and have a system in place to handle any issues that may arise with payments._
 
+***
 
-**User Story 8 - Admin logout**
+**USER STORY 8 - Admin approving/blocking new users**
 
-As an Admin, I should be able to logout when finished within the application.
+_As an admin, I want to be able to approve or block new user accounts, based on whether or not they meet the website's requirements and policies._
+
+***
+
+**USER STORY 9 - Admin approving/blocking new products**
+
+_As an admin, I want to be able to review new products added by sellers and approve or block them based on whether or not they meet the website's requirements and policies._
