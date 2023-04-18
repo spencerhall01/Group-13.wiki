@@ -4,16 +4,12 @@ _As a user (buyer, seller, or admin), I want to be able to log in and out of my 
 
 Task Breakdown:
 
- - Design a user interface that allows buyers to view a list of available products.
- - Implement the backend logic to retrieve the available products from the database.
- - Add a search functionality that allows buyers to search for products based on keywords or product names.
- - Ensure that the product list is updated in real-time and new products are displayed as soon as they are added to the database.
+ - Design and implement a login page and authentication system that verifies user credentials and creates a session upon successful login.
+ - Implement session management and access control to ensure that users are only able to access actions and pages appropriate for their role.
+ - Design and implement a user account creation process that allows new users to sign up for an account on the website with appropriate roles and permissions.
+ - Implement a logout function that destroys the user's session and logs them out of the website.
 
 Acceptance Testing:
-
- - Verify that the user interface meets the design requirements and is consistent with the user's expectations. Ensure that it is responsive, easy to navigate, and visually appealing.
-- Test the search functionality by entering different search terms and verifying that the results match the entered keywords or product names. Ensure that the search is case-insensitive, and that it returns relevant results even for partial matches.
-- Test the real-time update feature by adding new products to the database and verifying that they are displayed correctly.
 
 ***
 
@@ -23,18 +19,14 @@ _As a buyer, I want to be able to search for products based on keywords or categ
 
 Task Breakdown:
 
- - Implement a product detail page that displays detailed information about the selected item, including its price, description, and images.
- - Develop a shopping cart functionality that allows buyers to add items to their cart, modify the quantity, and remove items from the cart.
- - Implement a checkout functionality that allows buyers to enter their shipping address, select a payment method, and place an order.
- - Develop a payment gateway integration that allows buyers to pay for their orders securely and efficiently.
+ - Design and implement a user interface for the search function that allows buyers to enter keywords or select categories.
+ - Develop a search engine that uses algorithms to match keywords and categories to products in the database.
+ - Implement a search results page that displays products matching the search criteria in a user-friendly manner.
+ - Implement pagination to ensure that search results are displayed in a manageable and easily navigable format.
+ - Integrate the search function with the product catalog, so that only products that are available for purchase are displayed in the search results.
+ - Implement filters for search results based on various criteria, such as price range, seller rating, product rating, etc.
 
 Acceptance Testing:
-
- - Test the product detail page by selecting a product and verifying that the page displays detailed information about the selected item, including its price, description, and images. 
- - Ensure that the images are displayed correctly and that they are high-quality.
- - Test the shopping cart functionality by adding items to the cart, modifying the quantity, and removing items from the cart. Verify that the cart total is updated correctly, and that the shipping and tax charges are calculated correctly.
- - Test the checkout functionality by entering a shipping address, selecting a payment method, and placing an order. Verify that the order confirmation page is displayed correctly, and that the order details are accurate.
- - Test the payment gateway integration by simulating different payment scenarios, such as successful payment, failed payment, and payment cancellation. Verify that the payment process is secure and that the payment confirmation page is displayed correctly.
 
 ***
 
@@ -44,21 +36,13 @@ _As a buyer, I want to be able to compare products from multiple sellers based o
 
 Task Breakdown:
 
- - Design a user interface that prompts buyers to create an account or enter their login credentials.
- - Implement the backend logic to authenticate the buyer's login credentials against the database.
- - Develop a registration form that allows new buyers to create an account by providing their name, email address, and password.
- - Implement a session management mechanism that ensures the buyer remains authenticated throughout the browsing and purchasing session.
- - Develop a mechanism to securely store the buyer's login credentials and prevent unauthorized access or disclosure.
- - Develop a logout functionality that allows the buyer to sign out of the account securely and clear the session data.
- - Ensure that the application complies with relevant security standards and protocols, such as SSL, HTTPS, and OWASP Top 10.
+ - Design and implement a comparison feature that allows buyers to select multiple products to compare.
+ - Develop a system that collects and aggregates product data, such as price, reviews, and other relevant factors, for the comparison.
+ - Implement a comparison results page that displays the relevant product information side-by-side.
+ - Ensure the comparison feature is user-friendly and easy to navigate.
+ - Integrate the comparison feature with the product catalog and search function.
 
 Acceptance Testing:
-
- - Verify that the login and registration interfaces are displayed correctly and are consistent with the design mockups.
- - Test the login functionality by entering valid and invalid credentials and verifying that the application authenticates and rejects them accordingly.
- - Test the registration functionality by entering valid and invalid user data and verifying that the application accepts and rejects them accordingly.
- - Test the session management functionality by verifying that the application maintains the user's session data securely and clears it when the user logs out or the session expires.
- - Test the security features by verifying that the application implements SSL, HTTPS, and other security standards and protocols to protect the user's data.
 
 ***
 
@@ -66,11 +50,32 @@ Acceptance Testing:
 
 _As a buyer, I want to be able to add products to my cart and complete the checkout process, including entering my shipping and payment information._
 
+Task Breakdown:
+
+ - Develop a shopping cart feature for adding products to a user's cart.
+ - Create a checkout page for users to review their cart and enter their shipping and payment information.
+ - Integrate with a payment gateway to process transactions securely.
+ - Create a user account page for viewing order history and tracking information.
+ - Implement an inventory management system to track stock levels and availability.
+
+Acceptance Testing:
+
 ***
 
 **USER STORY 5 - Buyer returning products**
 
 _As a buyer, I want to be able to initiate returns for products that are damaged or not as described and receive a refund or exchange for my purchase._
+
+Task Breakdown:
+
+ - Create a user interface that allows buyers to initiate returns for products that are damaged or not as described.
+ - Provide a way for buyers to select the reason for their return and indicate whether they want a refund or exchange.
+ - Update the inventory tracking system to reflect the return request and ensure that the returned product is no longer available for purchase.
+ - Notify the seller of the return request and provide them with any relevant information.
+ - Provide a system for sellers to approve or reject return requests and indicate whether they will issue a refund or exchange.
+ - Update the buyer's account balance or initiate a refund to the payment method used for the purchase, based on the seller's response to the return request.
+
+Acceptance Testing:
 
 ***
 
